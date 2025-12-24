@@ -1,0 +1,1 @@
+/* thumbnail card that shows image, title, short description, and tech badges */

@@ -1,0 +1,1 @@
+/* expand a cards details when clicked. It will display a projects information */
